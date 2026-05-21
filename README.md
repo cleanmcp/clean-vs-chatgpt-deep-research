@@ -112,7 +112,7 @@ If you want to extend this: swap the paper. Try a denser one (a Mamba follow-up,
 
 https://tryclean.ai
 
-Clean is a local-first deep research tool with parallel sub-agents. It runs on your machine and against your files. This repository is the comparison data, prompts, and raw outputs — fork it, run your own paper through both tools, and open a PR with the results.
+Clean is a local-first IDE with proprietary QA and a deep research agent that runs parallel sub-agents against your files and the web. It runs on your machine, indexes your codebase and documents, and delivers token-optimized context across your workflow. This repository is the comparison data, prompts, and raw outputs from the research agent. Fork it, run your own paper through both tools, and open a PR with the results.
 
 ## License
 
